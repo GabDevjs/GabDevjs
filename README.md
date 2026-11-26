@@ -19,9 +19,9 @@ I build SaaS products, integrate external systems and help evolve applications t
 
 These case studies describe research and prototypes, not commercial deployments:
 
-- [Nodus](https://www.flaviogabriel.dev/projetos/nodus) — asynchronous B2B integration hub exploring outbox, idempotency and event delivery.
-- [Hugin](https://www.flaviogabriel.dev/projetos/hugin) — vendor-agnostic GPU inventory and telemetry on Linux.
-- [Elara](https://www.flaviogabriel.dev/projetos/elara) — hardware-aware foundation for a local AI runtime, with inference still on the roadmap.
+- **Nodus** · [Public repository](https://github.com/GabDevjs/nodus-integration-lab) · [Case study](https://www.flaviogabriel.dev/projetos/nodus) — asynchronous B2B integration hub exploring outbox, idempotency and event delivery.
+- **Hugin** · [Public repository](https://github.com/GabDevjs/hugin-telemetry) · [Case study](https://www.flaviogabriel.dev/projetos/hugin) — vendor-agnostic GPU inventory and telemetry on Linux.
+- **Elara** · [Public repository](https://github.com/GabDevjs/elara-local) · [Case study](https://www.flaviogabriel.dev/projetos/elara) — hardware-aware foundation for a local AI runtime, with inference still on the roadmap.
 
 ## Engineering interests
 
