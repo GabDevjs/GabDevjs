@@ -1,52 +1,34 @@
+# Hi, I'm Flávio Gabriel 👋
 
+Full-stack software engineer from Brazil, focused on backend architecture, B2B integrations and reliable software.
 
+I build SaaS products, integrate external systems and help evolve applications that already serve real business workflows. I also explore developer tools and local infrastructure through experimental projects.
 
-<h1 align="center">hey there 👋</h1>
+**[Portfolio](https://www.flaviogabriel.dev/) · [Case studies](https://www.flaviogabriel.dev/projetos) · [LinkedIn](https://www.linkedin.com/in/flavio-gabriel77/)**
 
-###
+## Selected public work
 
-<h3 align="left">👨‍💻 About Me</h3>
+| Project | What it demonstrates |
+| --- | --- |
+| [Kanbix plugin](https://github.com/GabDevjs/kanbix-plugin) | MCP integration, OAuth and scoped access for a productivity workspace. |
+| [Travel search technical challenge](https://github.com/GabDevjs/speedmilhas-desafio-pleno) | Concurrent supplier search, caching and progressive results using simulated providers. Independent technical exercise, not employer code. |
+| [ClaudeView (macOS)](https://github.com/GabDevjs/ClaudeView) · [Linux/COSMIC](https://github.com/GabDevjs/claude-view-cosmic) | Desktop utilities for monitoring local coding-assistant sessions. |
+| [Video processing API](https://github.com/GabDevjs/panda-video) | Asynchronous processing, FFmpeg and HLS. |
 
-###
+## Architecture lab
 
-<p align="left">I'm Flávio Gabriel from São Paulo, Brazil.<br><br>- 🔭 I’m working as a Full Stack Developer with over 3 years of experience.<br>- 📚 I'm currently learning and improving my skills in the latest technologies.<br>- ⚡ In my free time I enjoy discussing a wide range of topics, especially science and technology.</p>
+These case studies describe research and prototypes, not commercial deployments:
 
-###
+- [Nodus](https://www.flaviogabriel.dev/projetos/nodus) — asynchronous B2B integration hub exploring outbox, idempotency and event delivery.
+- [Hugin](https://www.flaviogabriel.dev/projetos/hugin) — vendor-agnostic GPU inventory and telemetry on Linux.
+- [Elara](https://www.flaviogabriel.dev/projetos/elara) — hardware-aware foundation for a local AI runtime, with inference still on the roadmap.
 
-<p align="center"><a href="https://github.com/GabDevjs" target="_blank"><img alt="Github" src="https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=Github&logoColor=white" /></a> <a href="https://www.linkedin.com/in/flavio-gabriel77/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="https://www.flaviogabrielportfolio.com.br/" target="_blank"><img alt="Meu site" src="https://img.shields.io/badge/site-%2312100E.svg?&style=for-the-badge&logo=Iconify&logoColor=white" /></a>
+## Engineering interests
 
-<h3 align="left">🛠 Language and tools</h3>
+- Multi-tenant SaaS, APIs and event-driven systems
+- Background jobs, idempotency and integration reliability
+- Developer tooling, local AI infrastructure and observability
+- TypeScript, Node.js, NestJS, React, Next.js, Go, PostgreSQL, Redis and Docker
 
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg" height="40" alt="adonis logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" height="40" alt="nestjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/adonisjs/adonisjs-original.svg" height="40" alt="adonis logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="40" alt="jest logo"  />
-</div>
-
-###
-
-<h3 align="left">🔥   My Stats :</h3>
-
-###
-
-
-![Snake animation Contribution Graph](https://raw.githubusercontent.com/GabDevjs/GabDevjs/output/github-snake-dark.svg)
+I keep professional work separate from public technical demonstrations. Experimental projects are labeled as such; I don't publish customer code or claim unmeasured results.
 
